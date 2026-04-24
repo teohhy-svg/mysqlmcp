@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mysql-minimal": {
+      "command": "node",
+      "args": ["/Users/teohhy/Documents/MYSQLMCP/src/index.js"]
+    }
+  }
+}
